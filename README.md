@@ -140,6 +140,7 @@ Select your language:
 - [JWS Online Library - All WT publications since 1880](https://jws-library.one/)
 - [JW Watch - This website has been launched to give voice to millions of Jehovah’s Witnesses around the world who would not normally have the opportunity to say what they really think about the Watch Tower Society](https://jwwatch.org/)
 - [Recovering From Religion - Offers peer support and professional support to people doubting their beliefs](https://www.recoveringfromreligion.org/)
+- [Test Every Teaching - Personal Bible research and studies: Do Jehovah's Witnesses teach what the Bible teaches?](https://afterdeathstudy.com/)
 - [What's Up Watchtower?](https://www.whatsupwatchtower.com/)
 
 <div align="right">
